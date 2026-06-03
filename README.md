@@ -1,30 +1,28 @@
 # 🍽️ Cravr — Food Discovery Platform
 
-**Truffle Black Edition** · PHP + MySQL · Dark-first design
-
 ---
 
-## ✅ Features
+## Features
 
 | Feature | Detail |
 |---|---|
-| 🔐 Auth | Register, login, logout · Profile with photo |
-| 📸 Posts | Up to 3 photos · caption · @mention · #hashtag |
-| ⭐ Ratings | 1–5 star rating per post · builds Taste Profile |
-| 🌶️ Taste Tags | Spicy, Sweet, Savory, Umami, Crispy, Creamy… |
-| 🍽️ Categories | Japanese, Italian, BBQ, Dessert, Coffee… 16 total |
-| 📰 Feed | 3 tabs: Recent · Trending · For You |
-| 🏆 Leaderboard | Top rated dishes this week |
-| 🗺️ Food Map | All locations on interactive Leaflet map |
-| 🔍 Search | Posts + People · filter by category |
-| 🎯 Taste Profile | Flavor DNA bars + auto badges |
-| ❤️ Like / Comment / Share | AJAX, no reload |
-| 👥 Follow / Unfollow | Follow system |
-| 🌙 Dark Mode | Auto-detects system + manual toggle |
+| Auth | Register, login, logout · Profile with photo |
+| Posts | Up to 3 photos · caption · @mention · #hashtag |
+| Ratings | 1–5 star rating per post · builds Taste Profile |
+| Taste Tags | Spicy, Sweet, Savory, Umami, Crispy, Creamy… |
+| Categories | Japanese, Italian, BBQ, Dessert, Coffee… 16 total |
+| Feed | 3 tabs: Recent · Trending · For You |
+| Leaderboard | Top rated dishes this week |
+| Food Map | All locations on interactive Leaflet map |
+| Search | Posts + People · filter by category |
+| Taste Profile | Flavor DNA bars + auto badges |
+| Like / Comment / Share | AJAX, no reload |
+| Follow / Unfollow | Follow system |
+| Dark Mode | Auto-detects system + manual toggle |
 
 ---
 
-## 🚀 Installation (Mac/XAMPP)
+## Installation (Mac/XAMPP)
 
 ### 1. Place files
 ```
@@ -85,7 +83,7 @@ cravr/
 ├── create.php          ← New post (photos + category + tags)
 ├── post.php            ← Post detail + ratings + map
 ├── profile.php         ← Profile + Taste Profile tab
-├── leaderboard.php     ← Weekly top dishes 🏆
+├── leaderboard.php     ← Weekly top dishes
 ├── explore.php         ← Food map
 ├── search.php          ← Search posts + people
 ├── login.php / register.php / logout.php
@@ -94,7 +92,7 @@ cravr/
 
 ---
 
-## 🎨 Design System
+## Design System
 
 | Token | Value |
 |---|---|
